@@ -103,6 +103,11 @@ export const lang_info: Record<string, language> = {
 		by: ['evangelicgirl'],
 		last_updated: 'latest',
 	},
+	hu: {
+		name: get_language_name('hu'),
+		by: ['elmebeteg'],
+		last_updated: 'latest',
+	},
 };
 
 export interface language {
@@ -131,6 +136,7 @@ export const trans = {
 		pl: ', ',
 		zh: ', ',
 		ja: '、',
+		hu: ', ',
 	},
 	and: {
 		// this is the end of a list
@@ -141,6 +147,7 @@ export const trans = {
 		es: ', y ',
 		pt: ' e ',
 		it: ', e ',
+		hu: ', és ',
 	},
 	or: {
 		// this is within a sentence
@@ -150,6 +157,7 @@ export const trans = {
 		es: ' o ',
 		pt: ' ou ',
 		it: ' o ',
+		hu: ' vagy ',
 	},
 	page_templates: {
 		// these are used for browser tab titles
@@ -169,6 +177,7 @@ export const trans = {
 			pl: '{page} na {brand} {build}.{sku}',
 			zh: '{page} - {brand} {build}.{sku}',
 			tr: '{page} ’de {brand} {build}.{sku}',
+			hu: '{page} a {brand}-n ({build}.{sku})',
 		},
 		name_type: {
 			// Friends - username on bleh 1234.56
@@ -181,6 +190,7 @@ export const trans = {
 			ru: '{name} - {page} в {brand} {build}.{sku}',
 			pl: '{name} - {page} na {brand} {build}.{sku}',
 			tr: '{name} - {page} ’de {brand} {build}.{sku}',
+			hu: '{name} - {page} a {brand}-n ({build}.{sku})',
 		},
 		name_sister_type: {
 			// Album by Artist - Albums on bleh 1234.56
@@ -194,6 +204,7 @@ export const trans = {
 			pl: '{name} od {sister} - {page} na {brand} {build}.{sku}',
 			zh: '{name} - {sister} - {page} - {brand} {build}.{sku}',
 			tr: '{name} - {sister} - {page} ’de {brand} {build}.{sku}',
+			hu: '{name} - {sister} - {page} a {brand}-n ({build}.{sku})',
 		},
 	},
 	badges: {
@@ -210,6 +221,7 @@ export const trans = {
 				pl: 'Brak odznak',
 				zh: '暂无徽章',
 				tr: 'Rozet Bulunamadı',
+				hu: 'Nincsenek jelvények',
 			},
 			reason: {
 				en: 'Become a sponsor to get a badge!',
@@ -222,6 +234,7 @@ export const trans = {
 				pl: 'Zostań sponosrem żeby otrzymać tę odznakę!',
 				zh: '成为赞助者以获得徽章！',
 				tr: 'Rozet kazanmak için sponsor ol!',
+				hu: 'Legyél szponzor, és szerezd meg a jelvényt!',
 			},
 		},
 		'user-status-subscriber': {
@@ -237,6 +250,7 @@ export const trans = {
 				pl: 'Last.fm Pro',
 				zh: 'Last.fm Pro',
 				tr: 'Last.fm Pro',
+				hu: 'Last.fm Pro',
 			},
 			reason: {
 				en: 'Active Pro subscription',
@@ -249,6 +263,7 @@ export const trans = {
 				pl: 'Aktywna subskrypcja Pro',
 				zh: '有效的 Pro 订阅',
 				tr: 'Aktif Pro aboneliği',
+				hu: 'Aktív Last.fm Pro előfizetés',
 			},
 		},
 		'user-status-staff': {
@@ -264,6 +279,7 @@ export const trans = {
 				pl: 'Personel',
 				zh: '官方成员',
 				tr: 'Personel',
+				hu: 'Személyzet',
 			},
 			reason: {
 				en: 'Official member of Last.fm',
@@ -276,6 +292,7 @@ export const trans = {
 				pl: 'Oficjalny członek Last.fm',
 				zh: 'Last.fm 官方成员',
 				tr: 'Resmi Last.fm üyesi',
+				hu: 'Hivatalos Last.fm-munkatárs',
 			},
 		},
 		'user-status-mod': {
@@ -291,6 +308,7 @@ export const trans = {
 				pl: 'Moderator',
 				zh: '版主',
 				tr: 'Moderatör',
+				hu: 'Moderátor',
 			},
 			reason: {
 				en: 'Official member of Last.fm',
@@ -303,6 +321,7 @@ export const trans = {
 				pl: 'Oficjalny członek Last.fm',
 				zh: 'Last.fm 官方成员',
 				tr: 'Resmi Last.fm üyesi',
+				hu: 'Hivatalos Last.fm-munkatárs',
 			},
 		},
 		'user-status-alum': {
@@ -317,6 +336,7 @@ export const trans = {
 				pt: 'Formado',
 				zh: '往届成员',
 				tr: 'Mezun',
+				hu: 'Ex-munkatárs'
 			},
 			reason: {
 				en: 'Former member of Last.fm',
@@ -329,6 +349,7 @@ export const trans = {
 				pl: 'Były członek Last.fm',
 				zh: '曾任 Last.fm 官方成员',
 				tr: 'Eski Last.fm üyesi',
+				hu: 'Volt Last.fm-munkatárs',
 			},
 		},
 		'label--fade': {
@@ -343,6 +364,7 @@ export const trans = {
 				pl: 'Obserwuje cię!',
 				zh: '关注了你！',
 				tr: 'Seni takip ediyor!',
+				hu: 'Követ téged!',
 			},
 		},
 		contributor: {
@@ -357,6 +379,7 @@ export const trans = {
 				pl: 'Kontrybutor',
 				zh: '贡献者',
 				tr: 'Destekçi',
+				hu: 'Közreműködő',
 			},
 			reason: {
 				en: 'Has worked on bleh or bwaa',
@@ -369,6 +392,7 @@ export const trans = {
 				pl: 'Pracowali nad bleh lub bwaa',
 				zh: '曾参与 bleh 或 bwaa 的开发工作',
 				tr: 'Bleh veya bwaa’da çalıştı',
+				hu: 'Közreműködött a bleh vagy a bwaa fejlesztésében'
 			},
 		},
 		translation: {
@@ -384,6 +408,7 @@ export const trans = {
 				pl: 'Tłumaczenia',
 				zh: '翻译',
 				tr: 'Çeviriler',
+				hu: 'Fordítások',
 			},
 		},
 		cat: {
@@ -399,6 +424,7 @@ export const trans = {
 				pl: 'Kotek!',
 				zh: '是一只小猫咪！！',
 				tr: 'Bu bir kedi!',
+				hu: 'Egy kiscica!',
 			},
 		},
 		sponsor: {
@@ -414,6 +440,7 @@ export const trans = {
 				pl: 'Sponsor',
 				zh: '赞助者',
 				tr: 'Sponsor',
+				hu: 'Szponzor',
 			},
 			reason: {
 				en: 'thank you from kate <3',
@@ -426,6 +453,7 @@ export const trans = {
 				pl: 'Podziękowania od kate <3',
 				zh: '来自 kate 的感谢 <3',
 				tr: 'kate’den teşekkürler <3',
+				hu: 'köszönet kate-től <3',
 			},
 		},
 		cute: {
@@ -439,6 +467,7 @@ export const trans = {
 				sv: 'Exklusiv',
 				ru: 'Зарезервированный',
 				zh: '专属',
+				hu: 'Fenntartott',
 			},
 		},
 		reserved: {
@@ -453,6 +482,7 @@ export const trans = {
 				pl: 'Zarezerwowany',
 				zh: '专属',
 				tr: 'Seçkin',
+				hu: 'Fenntartott'
 			},
 		},
 	},
@@ -465,6 +495,7 @@ export const trans = {
 			it: 'Questo distintivo è riservato per {u}',
 			de: 'Dieses Abzeichen ist speziell für {u} reserviert.',
 			ru: 'Этот значок зарезервирован специально для {u}',
+			hu: 'Ez a jelvény kizárólag {u} számára fenntartott.',
 		},
 		cute: {
 			// (female)
@@ -475,6 +506,7 @@ export const trans = {
 			it: 'Ha creato bleh', // it is a bit different, more as "created bleh" but it is neutral ~cuto
 			de: 'Entwickler von bleh',
 			ru: 'Создательница bleh',
+			hu: 'A bleh készitője',
 		},
 		sponsor: {
 			en: '{u} sponsors the development of bleh',
@@ -484,6 +516,7 @@ export const trans = {
 			it: '{u} sponsorizza lo sviluppo di bleh',
 			de: '{u} ist ein Sponsor von bleh',
 			ru: '{u} спонсирует разработку bleh',
+			hu: '{u} szponzorálja a bleh fejlesztését',
 		},
 		contributor: {
 			en: '{u} contributed to the development of bleh',
@@ -493,6 +526,7 @@ export const trans = {
 			it: '{u} ha contribuito allo sviluppo di bleh',
 			de: '{u} hat bei der Entwicklung von bleh geholfen',
 			ru: '{u} помогали в разработке bleh',
+			hu: '{u} hozzájárult a bleh fejlesztéséhez',
 		},
 		translation: {
 			en: '{u} helped in translating bleh',
@@ -502,6 +536,7 @@ export const trans = {
 			it: '{u} ha aiutato a tradurre bleh',
 			de: '{u} hat bei der Übersetzung von bleh geholfen',
 			ru: '{u} помогали в переводе bleh',
+			hu: '{u} segített a bleh lefordításában',
 		},
 	},
 	requires_higher_bleh_version: {
@@ -515,6 +550,7 @@ export const trans = {
 		pl: 'Wymaga nowszej wersji bleh',
 		zh: '需要更高版本的 bleh',
 		tr: 'Daha gelişmiş bleh versiyonu gerekiyor',
+		hu: 'Magasabb bleh-verziót igényel',
 	},
 	home: {
 		en: 'Home',
@@ -528,6 +564,7 @@ export const trans = {
 		pl: 'Dom',
 		zh: '概览',
 		tr: 'Anasayfa',
+		hu: 'Otthon',
 	},
 	library: {
 		en: 'Library',
@@ -541,6 +578,7 @@ export const trans = {
 		pl: 'Biblioteka',
 		zh: '音乐库',
 		tr: 'Kitaplık',
+		hu: 'Könyvtár',
 	},
 	playlists: {
 		en: 'Playlists',
@@ -554,6 +592,7 @@ export const trans = {
 		pl: 'Playlista',
 		zh: '播放列表',
 		tr: 'Çalma listeleri',
+		hu: 'Lejátszási listák',
 	},
 	shouts: {
 		en: 'Shouts',
@@ -567,6 +606,7 @@ export const trans = {
 		pl: 'Wiadomości',
 		zh: '留言',
 		tr: 'Pano',
+		hu: 'Üzenőfal',
 	},
 	send_quickly_with: {
 		// send a shout quickly with (keyboard shortcut)
@@ -581,6 +621,7 @@ export const trans = {
 		pl: 'Wyślij szybko używając {kbd}',
 		zh: '使用 {kbd} 快速发送',
 		tr: '{kbd} ile hızlıca gönder',
+		hu: 'Gyors küldés: {kbd}',
 	},
 	cant_shout: {
 		en: 'You cannot leave shouts here',
@@ -594,6 +635,7 @@ export const trans = {
 		pl: 'Nie możesz zostawiać tu wiadomości',
 		zh: '此处无法留言哦',
 		tr: 'Buraya yorum yapamazsın',
+		hu: 'Itt nem hagyhatsz üzenetet',
 	},
 	failed_to_send: {
 		en: 'Failed to send',
@@ -607,6 +649,7 @@ export const trans = {
 		pl: 'Błąd przy wysyłaniu',
 		zh: '发送失败',
 		tr: 'Gönderilemedi',
+		hu: 'Sikertlen elküldés',
 	},
 	sent: {
 		en: 'Sent',
@@ -620,6 +663,7 @@ export const trans = {
 		pl: 'Wysłano',
 		zh: '已发送',
 		tr: 'Gönderildi',
+		hu: 'Elküldve',
 	},
 	single_shout: {
 		en: 'viewing a single shout',
@@ -633,6 +677,7 @@ export const trans = {
 		pl: 'Wyświetlanie jednej wiadomości',
 		zh: '正在查看单条留言',
 		tr: 'Tek bir yorum görüntüleniyor',
+		hu: 'Egyetlen üzenet megtekintése',
 	},
 	about: {
 		// about me panel
@@ -647,6 +692,7 @@ export const trans = {
 		pl: 'O mnie',
 		zh: '关于我',
 		tr: 'Hakkımda',
+		hu: 'Rólam',
 	},
 	about_me_preview: {
 		// About Me
@@ -661,6 +707,7 @@ export const trans = {
 		pl: 'O mnie (podgląd)',
 		zh: '关于我 (预览)',
 		tr: 'Hakkımda',
+		hu: 'Rólam (előnézet)',
 	},
 	no_about: {
 		// username
@@ -675,6 +722,7 @@ export const trans = {
 		pl: '{u} siedzi cicho',
 		zh: '{u} 还在保持神秘',
 		tr: '{u} sessiz görünüyor',
+		hu: '{u} csendben van',
 	},
 	edit_wiki: {
 		en: 'Edit wiki',
@@ -688,6 +736,7 @@ export const trans = {
 		pl: 'Edytuj wiki',
 		zh: '编辑 wiki',
 		tr: 'Wiki’yi düzenle',
+		hu: 'Wiki szerkesztése',
 	},
 	read_more: {
 		en: 'Read more',
@@ -701,6 +750,7 @@ export const trans = {
 		pl: 'Czytaj więcej',
 		zh: '阅读更多',
 		tr: 'Devamını oku',
+		hu: 'Bővebben',
 	},
 	read_less: {
 		// if pressing read more extended content
@@ -711,6 +761,7 @@ export const trans = {
 		it: 'Leggi meno',
 		pl: 'Czytaj mniej',
 		de: 'Weniger anzeigen',
+		hu: 'Kevesebb',
 	},
 	refresh: {
 		en: 'Refresh',
@@ -724,6 +775,7 @@ export const trans = {
 		pl: 'Odśwież',
 		zh: '刷新',
 		tr: 'Yenile',
+		hu: 'Frissítés',
 	},
 	refreshed: {
 		en: 'Refreshed',
@@ -737,6 +789,7 @@ export const trans = {
 		pl: 'Odświeżono',
 		zh: '已刷新',
 		tr: 'Yenilendi',
+		hu: 'Frissített',
 	},
 	refresh_tracks: {
 		en: 'Refresh tracks',
@@ -750,6 +803,7 @@ export const trans = {
 		pl: 'Odśwież utwory',
 		zh: '刷新曲目',
 		tr: 'Parçaları yenile',
+		hu: 'Számok frissítése',
 	},
 	unavailable: {
 		en: 'Unavailable',
@@ -763,6 +817,8 @@ export const trans = {
 		pl: 'Niedostępne',
 		zh: '不可用',
 		tr: 'Mevcut değil',
+		hu: 'Nem elérhető',
+		
 	},
 	obsess: {
 		en: 'Obsess',
@@ -775,6 +831,7 @@ export const trans = {
 		pl: 'Ustaw obsesję',
 		zh: '设为热播单曲',
 		tr: 'Tutku',
+		hu: 'Kedvenc',
 	},
 	set_obsession: {
 		en: 'Set obsession',
@@ -787,11 +844,13 @@ export const trans = {
 		ru: 'Отметить как одержимость',
 		pl: 'Ustaw jako obsesję',
 		tr: 'Tutkunu ayarla',
+		hu: 'Beállítás aktuális kedvencként',
 	},
 	delete_obsession: {
 		en: 'Delete obsession',
 		es: 'Eliminar obsesión',
 		it: 'Elimina ossessione',
+		hu: 'Aktiális kedvenc törlése',
 	},
 	obsession_first: {
 		en: 'First to claim this obsession!',
@@ -804,6 +863,7 @@ export const trans = {
 		pl: 'Pierwszy w ustawieniu tej obsesji!',
 		zh: '你是首位将此设为热播单曲的人！',
 		tr: 'Bu tutkuyu ilk sahiplenen!',
+		hu: 'Az első aki a kedvenceihez tette!',
 	},
 	compare: {
 		en: 'Compare',
@@ -817,6 +877,7 @@ export const trans = {
 		pl: 'Porównaj',
 		zh: '对比',
 		tr: 'Karşılaştır',
+		hu: 'Összehasonlítás',
 	},
 	compare_plays: {
 		en: 'Compare plays',
@@ -830,6 +891,7 @@ export const trans = {
 		pl: 'Porównaj odtworzenia',
 		zh: '收听对比',
 		tr: 'Oynatmaları karşılaştır',
+		hu: 'Lejátszások összehasonlítása',
 	},
 	inverse_compare: {
 		name: {
@@ -843,6 +905,7 @@ export const trans = {
 			pl: 'Odwróć metodę porównania',
 			zh: '差异对比模式',
 			tr: 'Tersine karşılaştırma methodu',
+			hu: 'Fordított összehasonlítási mód',
 		},
 		body: {
 			en: 'Show items you do not share instead',
@@ -855,6 +918,7 @@ export const trans = {
 			zh: '改为显示双方未共有的项目',
 			tr: 'Paylaşmadığınız öğeleri göster',
 			pl: 'Zamiast tego pokaż rzeczy, których nie udostępniasz',
+			hu: 'Mutassa inkább a nem közös elemeket',
 		},
 	},
 	one_page: {
@@ -869,6 +933,7 @@ export const trans = {
 		pl: '1 strona',
 		zh: '1 页',
 		tr: '1 sayfa',
+		hu: '1 oldal',
 	},
 	count_pages: {
 		en: '{c} pages',
@@ -882,6 +947,7 @@ export const trans = {
 		pl: '{c} strony',
 		zh: '{c} 页',
 		tr: '{c} sayfa',
+		hu: '{c} oldal',
 	},
 	gathering_plays_for_user_pages: {
 		en: 'Gathering plays for {u} ({current_page}/{pages})',
@@ -894,6 +960,7 @@ export const trans = {
 		pl: 'Zbieranie odtworzeń dla {u} ({curremt_page}/{pages})',
 		zh: '正在获取 {u} 的播放记录 ({current_page}/{pages})',
 		tr: '{u} için oynatmalar toplanıyor',
+		hu: '{u} lejátszásainak keresése ({current_page}/{pages})',
 	},
 	nothing_in_common: {
 		en: 'Nothing in common (๑-﹏-๑)',
@@ -906,6 +973,7 @@ export const trans = {
 		pl: 'Nic wspólnego (๑-﹏-๑)',
 		zh: '暂无共同点 (๑-﹏-๑)',
 		tr: 'Ortak hiçbir şey yok (๑-﹏-๑)',
+		hu: 'Nincsen semmi közös (๑-﹏-๑)',
 	},
 	others_featured: {
 		// guest features on a song or album
@@ -919,6 +987,7 @@ export const trans = {
 		pl: 'Inni występujący',
 		zh: '其他客串艺术家',
 		tr: 'Diğer öne çıkanlar',
+		hu: 'További közreműködő(k)',
 	},
 	your_scrobbles: {
 		en: 'Your scrobbles',
@@ -932,6 +1001,7 @@ export const trans = {
 		pl: 'Twoje scrobbles',
 		zh: '你的 Scrobble 记录',
 		tr: 'Skroplamaların',
+		hu: 'Saját scrobble-k',
 	},
 	play: {
 		// play a song
@@ -946,6 +1016,7 @@ export const trans = {
 		pl: 'Odtwórz',
 		zh: '播放',
 		tr: 'Sanatçıyı Çal',
+		hu: 'Lejátszás',
 	},
 	plays: {
 		// your play count on a song or album or whatever
@@ -959,6 +1030,7 @@ export const trans = {
 		pl: 'Odtworzenia',
 		zh: '播放次数',
 		tr: 'skroplama',
+		hu: 'Lejátszások',
 	},
 	try_again: {
 		en: 'Try again',
@@ -971,6 +1043,7 @@ export const trans = {
 		pl: 'Spróbuj ponownie',
 		zh: '重试',
 		tr: 'Yeniden dene',
+		hu: 'Próbáld újra',
 	},
 	back: {
 		en: 'Back',
@@ -984,6 +1057,7 @@ export const trans = {
 		pl: 'Cofnij',
 		zh: '返回',
 		tr: 'Geri',
+		hu: 'Vissza',
 	},
 	settings: {
 		en: 'Settings',
@@ -997,6 +1071,7 @@ export const trans = {
 		pl: 'Ustawienia',
 		zh: '设置',
 		tr: 'Ayarlar',
+		hu: 'Beállítások',
 	},
 	on_ignore_list: {
 		en: 'Ignored',
@@ -1010,6 +1085,7 @@ export const trans = {
 		pl: 'Ignorowani',
 		zh: '已忽略',
 		tr: 'Görmezden geliniyor',
+		hu: 'Figyelmen kívül hagyva',
 	},
 	close_friends: {
 		en: 'Close friends',
@@ -1020,6 +1096,7 @@ export const trans = {
 		it: 'Amici stretti',
 		tr: 'Yakın arkadaşlar',
 		pl: 'Bliscy znajomi',
+		hu: 'Közeli barátok',
 	},
 	friends: {
 		en: 'Friends',
@@ -1033,6 +1110,7 @@ export const trans = {
 		pl: 'Znajomi',
 		zh: '好友',
 		tr: 'Arkadaşlar',
+		hu: 'Barátok',
 	},
 	friends_setting: {
 		en: 'Keep up to date on what your friends are listening to',
@@ -1045,6 +1123,7 @@ export const trans = {
 		pl: 'Sprawdź czego słuchają twoi znajomi',
 		zh: '实时关注好友的收听动态',
 		tr: 'Arkadaşlarının dinlediklerini takipte kal',
+		hu: 'Maradj naprakész arról, hogy mit hallgatnak a barátaid',
 	},
 	add_friends: {
 		en: 'Add close friends',
@@ -1055,6 +1134,7 @@ export const trans = {
 		it: 'Aggiungi amici stretti',
 		tr: 'Yakın arkadaşlara ekle',
 		pl: 'Dodaj znajomych',
+		hu: 'Közeli barát hozzáadása',
 	},
 	edit_close_friends: {
 		en: 'Edit close friends',
@@ -1065,6 +1145,7 @@ export const trans = {
 		it: 'Modifica amici stretti',
 		tr: 'Yakın arkadaşları düzenle',
 		pl: 'Edytuj bliskich znajomych',
+		hu: 'Közeli barátok szerkesztése',
 	},
 	starred_friend: {
 		name: {
@@ -1079,6 +1160,7 @@ export const trans = {
 			pl: 'Ulubieni znajomi',
 			zh: '特别关注',
 			tr: 'Yıldızlanmış arkadaşlar',
+			hu: 'Kiemelt barát',
 		},
 		body: {
 			en: 'View their scrobbles alongside yours at all times',
@@ -1091,6 +1173,7 @@ export const trans = {
 			pl: 'Zawsze wyświetlaj ich scrobbles łącznie z twoimi',
 			zh: '随时将他们的 Scrobble 记录与你的并列显示',
 			tr: 'Her zaman benim skroplamalarımla görüntüle',
+			hu: 'Nézd bármikor éppen mit hallgatnak a saját lejátszásaid mellett',
 		},
 		notice: {
 			en: 'Not seeing the options you’re after? Fill out your friends list in the settings.',
@@ -1103,6 +1186,7 @@ export const trans = {
 			pl: 'Nie ma czego szukasz? Wypełnij swoją listę znajomych w ustawieniach.',
 			zh: '没有看到想要的选项？请在设置中完善你的好友列表。',
 			tr: 'Aradığın seçenekleri göremiyor musun? Ayarlarda arkadaş listeni doldurmayı dene.',
+			hu: 'Nem találod a beállítást amit keresel? Tölts ki a barátlistádat a beállításokban.',
 		},
 	},
 	friend_difference: {
@@ -1114,6 +1198,7 @@ export const trans = {
 		it: 'Gli amici stretti sono un sistema di bleh che ti permette di rimanere aggiornato sulla cronologia di ascolto dei tuoi amici, senza influenzare la tua lista di follower.',
 		tr: 'Yakın arkadaşlar, arkadaşlarının dinleme geçmişini takipte kalmanı yarayan bir bleh sistemidir. Takip ettiklerin’e değişiklikte bulunmaz.',
 		pl: 'Bliscy znajomi to system, który pozwala śledzić historię odtwarzania utworów przez znajomych, ale nie ma wpływu na listę obserwowanych.',
+		hu: 'A "közeli barátok" egy bleh-funkció, amely lehetővé teszi, hogy naprakész maradj a barátaid hallgatási előzményeivel. Nem befolyásolja a követési listádat.',
 	},
 	friend_difference_min: {
 		en: 'bleh-only',
@@ -1124,6 +1209,7 @@ export const trans = {
 		it: 'solo su bleh',
 		tr: 'bleh’e özel',
 		pl: 'Tylko bleh',
+		hu: 'Csak a bleh-ben',
 	},
 	add_as_friend: {
 		en: 'Add as close friend',
@@ -1134,6 +1220,7 @@ export const trans = {
 		it: 'Aggiungi come amico stretto',
 		tr: 'Yakın arkadaş olarak ekle',
 		pl: 'Dodaj jako bliskiego znajomego',
+		hu: 'Közeli barát hozzáadása',
 	},
 	remove_friend: {
 		name: {
@@ -1145,6 +1232,7 @@ export const trans = {
 			it: 'Rimuovi amico stretto',
 			tr: 'Yakın arkadaşlıktan çıkar',
 			pl: 'Usuń bliskiego znajomego',
+			hu: 'Közeli barát eltávolítása',
 		},
 		body: {
 			en: 'Continue removing {u} as a close friend? (bleh-only)',
@@ -1154,6 +1242,7 @@ export const trans = {
 			es: '¿Continuar y remover a {u} como amigo cercano? (Solo en bleh)',
 			it: 'Vuoi continuare a rimuovere {u} come amico stretto? (solo su bleh)',
 			pl: 'Czy dalej chcesz usunąć {u} z listy bliskich znajomych? (tylko „bleh”)',
+			hu: 'Biztos elszeretnéd távolítani {u}-t a közeli barátaidból? (csak a bleh-ben)',
 		},
 	},
 	added_as_friend: {
@@ -1165,6 +1254,7 @@ export const trans = {
 		it: 'Amico stretto aggiunto',
 		tr: 'Yakın arkadaş eklendi',
 		pl: 'Dodano jako bliskiego znajomego',
+		hu: 'Közeli barát hozzáadva',
 	},
 	removed_friend: {
 		en: 'Removed close friend',
@@ -1175,6 +1265,7 @@ export const trans = {
 		it: 'Amico stretto rimosso',
 		tr: 'Yakın arkadaşlıktan çıkarıldı',
 		pl: 'Usunięto bliskiego znajomego',
+		hu: 'Közeli barát eltávolítva',
 	},
 	added_star: {
 		en: 'Added star status',
@@ -1186,6 +1277,7 @@ export const trans = {
 		ru: 'Добавлены в избранное',
 		pl: 'Dodano do ulubionych',
 		zh: '已设为特别关注',
+		hu: 'Kiemelt státusz hozzáadva',
 	},
 	add_as_starred_friend: {
 		en: 'Star friend',
@@ -1197,6 +1289,7 @@ export const trans = {
 		ru: 'Добавить друга в избранное',
 		pl: 'Oznacz znajomego jako ulubieni',
 		zh: '设为特别关注',
+		hu: 'Kiemelt barát'
 	},
 	removed_star: {
 		en: 'Removed star status',
@@ -1208,6 +1301,7 @@ export const trans = {
 		ru: 'Удалены из избранного',
 		pl: 'Usunięto z ulubionych',
 		zh: '已取消特别关注',
+		hu: 'Kiemelt státusz eltávolítva',
 	},
 	remove_as_star_friend: {
 		en: 'Remove star status',
@@ -1219,6 +1313,7 @@ export const trans = {
 		ru: 'Удалить из избранного',
 		pl: 'Usuń z ulubionych',
 		zh: '取消特别关注',
+		hu: 'Kiemelt státusz eltávolítása',
 	},
 	aka: {
 		en: 'aka.',
@@ -1230,6 +1325,7 @@ export const trans = {
 		ru: 'он же',
 		pl: 'Znani również jako',
 		zh: '又名',
+		hu: 'aka.'
 	},
 	account_pronouns: {
 		en: 'Pronouns',
@@ -1242,6 +1338,7 @@ export const trans = {
 		ru: 'местоимения',
 		pl: 'Zaimki',
 		zh: '代词',
+		hu: 'Névmások',
 	},
 	account_creation: {
 		// dont translate to 'scrobbling since'
@@ -1253,6 +1350,7 @@ export const trans = {
 		it: 'Data di creazione dell’account',
 		ja: 'アカウント作成日',
 		pl: 'Data utworzenia konta',
+		hu: 'Fiók létrehozási dátuma',
 	},
 	account_scrobbling_since_replace: {
 		// copy this from last.fm 1:1 (including the space at the end if there)
@@ -1267,6 +1365,8 @@ export const trans = {
 		ru: 'скробблинг с ',
 		pl: 'scrobbluje od ',
 		zh: '音乐记录始于 ',
+		hu: 'legelső scrobble ',
+
 	},
 	edit: {
 		en: 'Edit',
@@ -1279,6 +1379,7 @@ export const trans = {
 		ru: 'Редактировать',
 		pl: 'Edytuj',
 		zh: '编辑',
+		hu: 'Szerkesztés',
 	},
 	bulk_edit: {
 		// as in the Last.fm 'Bulk Edit' open-source extension
@@ -1291,6 +1392,7 @@ export const trans = {
 		ru: 'Массовое редактирование',
 		pl: 'Edytuj masowo',
 		zh: '批量编辑',
+		hu: 'Tömeges szerkesztés',
 	},
 	scrobble: {
 		en: 'Scrobble',
@@ -1302,6 +1404,7 @@ export const trans = {
 		ru: 'Скроббл',
 		pl: 'Scrobble',
 		zh: 'Scrobble',
+		hu: 'Scrobble',
 	},
 	scrobble_value: {
 		en: 'Scrobble {v}',
@@ -1312,6 +1415,7 @@ export const trans = {
 		pt: 'Scrobble {v}',
 		pl: 'Scrobble {v}',
 		zh: 'Scrobble {v}',
+		hu: 'Scrobble-ölés: {v}',
 	},
 	average: {
 		// scrobble average
@@ -1325,6 +1429,7 @@ export const trans = {
 		ru: 'Среднее',
 		pl: 'Średnio',
 		zh: '平均',
+		hu: 'Átlag',
 	},
 	scrobbles: {
 		en: 'Scrobbles',
@@ -1337,6 +1442,7 @@ export const trans = {
 		ru: 'Прослушивания',
 		pl: 'Scrobble',
 		zh: 'Scrobble',
+		hu: 'Scrobble',
 	},
 	count_plays: {
 		// e.g. 20 plays in a music grid
@@ -1351,6 +1457,7 @@ export const trans = {
 		ru: '{c} прослушиваний', // problem with rus. language using different versions of same word for different number -- craw
 		pl: '{c} Scrobbles',
 		zh: '{c} 次播放',
+		hu: '{c} lejátszás',
 	},
 	count_tracks: {
 		// tracks on an album
@@ -1361,6 +1468,7 @@ export const trans = {
 		es: '{c} temas',
 		it: '{c} tracce',
 		pl: '{c} utworów',
+		hu: '{c} szám',
 	},
 	count_scrobbles: {
 		en: '{c} scrobbles',
@@ -1372,6 +1480,8 @@ export const trans = {
 		ru: '{c} скробблов', // same here -- craw
 		pl: '{c} scrobbli',
 		zh: '{c} 次 Scrobble',
+		hu: '{c} scrobble',
+
 	},
 	listens: {
 		// base on native Last.fm ui
@@ -1384,6 +1494,7 @@ export const trans = {
 		ru: 'прослушивания',
 		zh: '音乐记录',
 		pl: 'Scrobbles',
+		hu: 'lejátszások'
 		count: {
 			en: '{c} listens',
 			de: '{c} Scrobbles',
@@ -1394,6 +1505,7 @@ export const trans = {
 			ru: '{c} прослушиваний', // and here -- craw
 			zh: '{c} 次播放',
 			pl: '{c} Scrobbles',
+			hu: '{c} lejátszás',
 		},
 	},
 	new_scrobble: {
@@ -1406,6 +1518,7 @@ export const trans = {
 		ru: 'Новый скроббл',
 		pl: 'Nowe scrobble',
 		zh: '新建 Scrobble',
+		hu: 'Új scrobble',
 	},
 	scrobble_failed: {
 		en: 'Scrobble could not be sent',
@@ -1417,6 +1530,7 @@ export const trans = {
 		ru: 'Не удалось отправить скроббл',
 		pl: 'Nie udało się wysłać scrobble',
 		zh: '无法发送 Scrobble',
+		hu: 'A scrobble-t nem lehetett elküldeni',
 	},
 	scrobble_error_codes: {
 		// https://www.Last.fm/api/show/track.scrobble
@@ -1430,6 +1544,7 @@ export const trans = {
 			ru: 'Имя исполнителя проигнорировано',
 			pl: 'Imię artysty zignorowane',
 			zh: '艺术家名称被忽略',
+			hu: 'Az előadó neve figyelmen kívül lett hagyva'
 		},
 		2: {
 			en: 'Track name was ignored',
@@ -1441,6 +1556,7 @@ export const trans = {
 			ru: 'Название трека проигнорировано',
 			pl: 'Tytuł utworu zignorowany',
 			zh: '单曲名称被忽略',
+			hu: 'A szám neve figyelmen kívül lett hagyva',
 		},
 		3: {
 			en: 'Timestamp is too old',
@@ -1452,6 +1568,7 @@ export const trans = {
 			ru: 'Временная метка слишком старая',
 			pl: 'Timestamp jest zbyt stary',
 			zh: '时间戳过早',
+			hu: 'A megadott időpont túl régi',
 		},
 		4: {
 			en: 'Timestamp is too new',
@@ -1463,6 +1580,7 @@ export const trans = {
 			ru: 'Временная метка слишком новая',
 			pl: 'Timestamp jest zbyt nowy',
 			zh: '时间戳过晚',
+			hu: 'A megadott időpont túl új',
 		},
 		5: {
 			en: 'Daily scrobble limit exceeded',
@@ -1474,6 +1592,7 @@ export const trans = {
 			ru: 'Превышен дневной лимит скробблов',
 			pl: 'Przekroczono dzienny limit scrobbles',
 			zh: '已超出每日 Scrobble 上限',
+			hu: 'Napi scrobble-limit túllépve',
 		},
 	},
 	artist: {
@@ -1487,6 +1606,7 @@ export const trans = {
 		ru: 'Исполнитель',
 		pl: 'Artysta',
 		zh: '艺术家',
+		hu: 'Előadó',
 	},
 	artists: {
 		en: 'Artists',
@@ -1499,6 +1619,7 @@ export const trans = {
 		ru: 'Исполнители',
 		pl: 'Artyści',
 		zh: '艺术家',
+		hu: 'Előadók',
 	},
 	artists_tooltip: {
 		en: 'Multiple artists are grouped into this profile',
@@ -1510,6 +1631,7 @@ export const trans = {
 		ru: 'В этом профиле сгруппированы несколько исполнителей',
 		pl: 'Wielu artystów ugrupowano na ten profil',
 		zh: '该资料页汇总了多位艺术家的信息',
+		hu: 'Több előadó is csoportosítva van erre a profilra',
 	},
 	album: {
 		en: 'Album',
@@ -1522,6 +1644,7 @@ export const trans = {
 		ru: 'Альбом',
 		pl: 'Album',
 		zh: '专辑',
+		hu: 'Album',
 	},
 	albums: {
 		en: 'Albums',
@@ -1534,6 +1657,7 @@ export const trans = {
 		ru: 'Альбомы',
 		pl: 'Albumy',
 		zh: '专辑',
+		hu: 'Albumok',
 	},
 	albums_and_tracks: {
 		en: 'Albums and tracks',
@@ -1546,6 +1670,7 @@ export const trans = {
 		ru: 'Альбомы и треки',
 		pl: 'Albumy i utwory',
 		zh: '专辑与单曲',
+		hu: 'Albumok és számok',
 	},
 	album_artist: {
 		en: 'Album Artist',
@@ -1558,6 +1683,7 @@ export const trans = {
 		ru: 'Исполнитель альбома',
 		pl: 'Artyści albumu',
 		zh: '专辑艺术家',
+		hu: 'Album előadó',
 	},
 	single: {
 		// release type
@@ -1571,6 +1697,7 @@ export const trans = {
 		ru: 'Сингл',
 		pl: 'Singiel',
 		zh: '单曲',
+		hu: 'Single',
 	},
 	track: {
 		en: 'Track',
@@ -1583,6 +1710,7 @@ export const trans = {
 		ru: 'Трек',
 		pl: 'Utwór',
 		zh: '单曲',
+		hu: 'Szám',
 	},
 	tracks: {
 		en: 'Tracks',
@@ -1595,6 +1723,7 @@ export const trans = {
 		ru: 'Треки',
 		pl: 'Utwory',
 		zh: '单曲',
+		hu: 'Számok',
 	},
 	appearance: {
 		en: 'Appearance',
@@ -1607,6 +1736,7 @@ export const trans = {
 		ru: 'Внешний вид',
 		pl: 'Wygląd',
 		zh: '外观',
+		hu: 'Megjelenés',
 	},
 	visual: {
 		en: 'Visual',
@@ -1619,6 +1749,7 @@ export const trans = {
 		ru: 'Оформление',
 		pl: 'Wizualizacja',
 		zh: '视觉',
+		hu: 'Vizuális',
 	},
 	theme: {
 		en: 'Theme',
@@ -1631,6 +1762,7 @@ export const trans = {
 		ru: 'Тема',
 		pl: 'Motyw',
 		zh: '主题',
+		hu: 'Téma',
 	},
 	theme_day: {
 		name: {
@@ -1643,6 +1775,7 @@ export const trans = {
 			ru: 'Светлая',
 			pl: 'Dzień',
 			zh: '浅色模式',
+			hu: 'Nappal',
 		},
 		body: {
 			en: 'When your system reports light theme',
@@ -1654,6 +1787,7 @@ export const trans = {
 			ru: 'Когда в системе используется светлая тема',
 			pl: 'Jak w systemie jest wybrany jasny motyw',
 			zh: '当系统处于浅色主题时应用',
+			hu: 'Amikor a rendszered világos témát használ',
 		},
 	},
 	theme_night: {
@@ -1667,6 +1801,7 @@ export const trans = {
 			ru: 'Ночная',
 			pl: 'Noc',
 			zh: '深色模式',
+			hu: 'Éjjel',
 		},
 		body: {
 			en: 'When your system reports dark theme',
@@ -1678,6 +1813,7 @@ export const trans = {
 			ru: 'Когда в системе используется тёмная тема', //don't ever disrespect my goat ё -- wun4
 			pl: 'Jak w systemie jest wybrany ciemny motyw',
 			zh: '当系统处于深色主题时应用',
+			hu: 'Amikor a rendszered sötét témát használ',
 		},
 	},
 	adapt_theme: {
@@ -1687,6 +1823,7 @@ export const trans = {
 		it: 'Segui le impostazioni di sistema',
 		pt: 'Seguir o padrão do sistema',
 		de: 'Systemeinstellungen Übernehmen',
+		hu: 'Rendszerbeállízások alkalmazása',
 	},
 	theme_schedule: {
 		en: 'Choose which theme preference to apply based on your system theme.',
@@ -1698,6 +1835,7 @@ export const trans = {
 		ru: 'Выберите тему, которая будет применяться в зависимости от системной темы.',
 		pl: 'Wybierz jaki motyw ustawić bazując na motywie systemu',
 		zh: '根据系统主题偏好选择要应用的主题。',
+		hu: 'Válaszd ki, hogy melyik téma legyen aktív a rendszered beállításai alapján.'
 	},
 	themes: {
 		name: {
@@ -1711,6 +1849,7 @@ export const trans = {
 			ru: 'Темы',
 			pl: 'Motywy',
 			zh: '主题',
+			hu: 'Témák',
 		},
 		light: {
 			en: 'Light',
@@ -1723,6 +1862,7 @@ export const trans = {
 			ru: 'Светлая',
 			pl: 'Jasny',
 			zh: '浅色',
+			hu: 'Világos',
 		},
 		ink: {
 			en: 'Ink',
@@ -1735,6 +1875,7 @@ export const trans = {
 			ru: 'Чернила',
 			pl: 'Tusz',
 			zh: '墨色',
+			hu: 'Tinta',
 		},
 		dark: {
 			en: 'Ash',
@@ -1747,6 +1888,7 @@ export const trans = {
 			ru: 'Пепел', // straight translate of word 'ash' -- craw
 			pl: 'Popiół', // imo Popiół fits better here than "Kurz" -- which means dust
 			zh: '烟灰',
+			hu: 'Hamu',
 		},
 		darker: {
 			en: 'Dark',
@@ -1759,6 +1901,7 @@ export const trans = {
 			ru: 'Темная',
 			pl: 'Ciemny',
 			zh: '深色',
+			hu: 'Sötét',
 		},
 		oled: {
 			en: 'Void',
@@ -1771,6 +1914,7 @@ export const trans = {
 			ru: 'Пустота',
 			pl: 'Otchłań',
 			zh: '虚空',
+			hu: 'Éjfekete',
 		},
 		rose_pine: {
 			// https://rosepinetheme.com
@@ -1779,6 +1923,7 @@ export const trans = {
 			it: 'Rosé Pine',
 			pt: 'Rosé Pine',
 			de: 'Rosé Pine',
+			hu: 'Rozé Fenyő',
 		},
 		rose_pine_dawn: {
 			// https://rosepinetheme.com
@@ -1787,6 +1932,7 @@ export const trans = {
 			it: 'Rosé Pine Dawn',
 			pt: 'Rosé Pine Dawn',
 			de: 'Rosé Pine Dawn',
+			hu: 'Rozé Fenyő Hajnal'
 		},
 		kanagawa: {
 			// https://github.com/rebelot/kanagawa.nvim
@@ -1795,6 +1941,7 @@ export const trans = {
 			it: 'Kanagawa',
 			pt: 'Kanagawa',
 			de: 'Kanagawa',
+			hu: 'Kanagawa',
 		},
 		kanagawa_dragon: {
 			// https://github.com/rebelot/kanagawa.nvim
@@ -1803,6 +1950,7 @@ export const trans = {
 			it: 'Kanagawa Dragon',
 			pt: 'Kanagawa Dragon',
 			de: 'Kanagawa Dragon',
+			hu: 'Kanagawa Sárkány',
 		},
 	},
 	bright: {
@@ -1813,6 +1961,7 @@ export const trans = {
 			pt: 'Claro',
 			it: 'Chiaro',
 			de: 'Hell',
+			hu: 'Világos',
 		},
 		body: {
 			en: 'Perfect for daylight',
@@ -1820,6 +1969,7 @@ export const trans = {
 			pt: 'Perfeito para a luz do dia',
 			it: 'Perfetto per la luce del giorno',
 			de: 'Perfekt für Tageslicht',
+			hu: 'Tökéletes a napfényben',
 		},
 	},
 	moody: {
@@ -1829,12 +1979,14 @@ export const trans = {
 			es: 'Sombrío',
 			pt: 'Melancólico',
 			it: 'Cupo',
+			hu: 'Hangulatos'
 		},
 		body: {
 			en: 'Get cosy under the moonlight',
 			es: 'Acurrúcate bajo la luz de la luna',
 			pt: 'Aconchegue-se sob o luar',
 			it: 'Accomodati sotto la luce della luna',
+			hu: 'Helyezd kényelembe magad a holdfényben',
 		},
 	},
 	colours: {
@@ -1848,6 +2000,7 @@ export const trans = {
 		ru: 'Цвета',
 		pl: 'Kolory',
 		zh: '颜色',
+		hu: 'Színek',
 	},
 	edit_colour: {
 		en: 'Edit colour',
@@ -1855,6 +2008,7 @@ export const trans = {
 		it: 'Modifica colore',
 		pt: 'Editar cor',
 		de: 'Farbe ändern',
+		hu: 'Színek szerkesztése',
 	},
 	adaptive: {
 		en: 'Adaptive',
@@ -1866,6 +2020,7 @@ export const trans = {
 		ru: 'Адаптивный',
 		pl: 'Adaptacyjny',
 		zh: '自适应',
+		hu: 'Adaptív',
 	},
 	adaptive_tip: {
 		en: 'Your theme preference will be either {day} or {night}, based on your system.',
@@ -1877,6 +2032,7 @@ export const trans = {
 		ru: 'Предпочтительная тема будет {day} или {night} в зависимости от настроек вашей системы.',
 		pl: 'Twój motyw ustawi się jako {day} albo {night}, według ustawień twojego systemu.',
 		zh: '将根据系统设置，为您应用 {day} 或 {night}。',
+		hu: 'A téma beállításod {day} vagy {night} lesz, a rendszerbeállításaid alapján.',
 	},
 	change_schedule: {
 		en: 'Change schedule',
